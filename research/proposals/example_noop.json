@@ -1,0 +1,18 @@
+{
+  "id": "example_noop",
+  "base_ref": "HEAD",
+  "title": "Example No-Op Smoke Proposal",
+  "hypothesis": "A no-op execution should exercise the pipeline without changing model behavior.",
+  "track_requested": "record_10min_16mb",
+  "allowed_paths": [
+    "."
+  ],
+  "edit_brief": "Do not make any code changes; leave the worktree untouched.",
+  "train_command_key": "record_10min_16mb",
+  "budget_overrides": {},
+  "comparison_group": "record_10min_16mb",
+  "rollback_notes": "Expected dry-run example that may roll back.",
+  "planner_context": {
+    "note": "Template proposal for harness dry runs."
+  }
+}

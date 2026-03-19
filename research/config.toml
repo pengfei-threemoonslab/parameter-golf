@@ -1,0 +1,17 @@
+# Execution plumbing for the autonomous research harness.
+# Fill in planner_cmd, editor_cmd, and runner_cmd.* with local command templates.
+# Available template variables:
+#   {repo_root} {worktree} {run_dir} {proposal_path} {agent_spec_path}
+#   {config_path} {experiment_id} {branch} {base_ref} {budget_env}
+
+planner_cmd = ""
+editor_cmd = ""
+harness_check_cmd = "python3 -m unittest discover -s tests -p 'test_*.py'"
+worktree_root = "/tmp/parameter-golf-worktrees"
+promotion_branch_prefix = "codex/research/"
+min_promote_delta_bpb = 0.001
+
+[runner_cmd]
+record_10min_16mb = ""
+non_record_16mb = ""
+local_smoke = ""
