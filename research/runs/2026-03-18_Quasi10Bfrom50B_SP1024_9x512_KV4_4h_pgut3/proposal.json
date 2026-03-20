@@ -1,0 +1,19 @@
+{
+  "allowed_paths": [
+    "records/"
+  ],
+  "base_ref": "backfilled-record",
+  "budget_overrides": {},
+  "comparison_group": "non_record_16mb",
+  "edit_brief": "Historical record import.",
+  "hypothesis": "Backfilled historical reference run.",
+  "id": "2026-03-18_Quasi10Bfrom50B_SP1024_9x512_KV4_4h_pgut3",
+  "planner_context": {
+    "backfilled_at": "2026-03-19T07:37:00Z",
+    "source_log": "/Users/pengfeihu/code/parameter-golf/records/track_non_record_16mb/2026-03-18_Quasi10Bfrom50B_SP1024_9x512_KV4_4h_pgut3/train.log"
+  },
+  "rollback_notes": "Historical backfill.",
+  "title": "4-Hour Quasi-10B SP1024",
+  "track_requested": "non_record_16mb",
+  "train_command_key": "non_record_16mb"
+}

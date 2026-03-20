@@ -1,0 +1,19 @@
+{
+  "allowed_paths": [
+    "records/"
+  ],
+  "base_ref": "backfilled-record",
+  "budget_overrides": {},
+  "comparison_group": "record_10min_16mb",
+  "edit_brief": "Historical record import.",
+  "hypothesis": "Backfilled historical reference run.",
+  "id": "2026-03-17_NaiveBaseline",
+  "planner_context": {
+    "backfilled_at": "2026-03-19T07:37:00Z",
+    "source_log": "/Users/pengfeihu/code/parameter-golf/records/track_10min_16mb/2026-03-17_NaiveBaseline/train.log"
+  },
+  "rollback_notes": "Historical backfill.",
+  "title": "Naive Baseline",
+  "track_requested": "record_10min_16mb",
+  "train_command_key": "record_10min_16mb"
+}
